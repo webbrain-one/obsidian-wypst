@@ -98,6 +98,6 @@ export class WypstSettingTab extends PluginSettingTab {
 }
 
 function hasLatexCommand(expr: string) {
-	const regex = /\\\S/;
+	const regex = /\\\S|frak|'/;
 	return regex.test(expr);
 }
